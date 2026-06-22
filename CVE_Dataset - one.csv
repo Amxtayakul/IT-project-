@@ -1,0 +1,244 @@
+vendorProject,vulnerabilityType
+WatchGuard,Out-of-Bounds Write
+ASUS,Embedded Malicious Code (Supply Chain)
+SonicWall,Privilege Escalation
+Cisco,Improper Input Validation
+Fortinet,Improper Verification of Cryptographic Signature
+Gladinet,Path Traversal / File Inclusion
+Apple,Use-After-Free
+Sierra Wireless,Unrestricted File Upload
+Google,Out-of-Bounds Memory Access
+OSGeo,XXE (XML External Entity)
+RARLAB,Path Traversal / File Inclusion
+Microsoft,Use-After-Free
+D-Link,Buffer Overflow
+Array Networks,OS Command Injection
+Meta,Remote Code Execution (RCE)
+OpenPLC,File Upload Abuse
+Android,Information Disclosure
+Android,Privilege Escalation
+OpenPLC,Cross-Site Scripting (XSS)
+Oracle,Authentication Bypass
+Google,Type Confusion
+Fortinet,OS Command Injection
+Fortinet,Path Traversal / File Inclusion
+Gladinet,Privilege Escalation
+Microsoft,Race Condition
+WatchGuard,Out-of-Bounds Write
+Samsung,Out-of-Bounds Write
+CWP,OS Command Injection
+Gladinet,Information Disclosure
+Broadcom,Privilege Escalation
+XWiki,Code Injection
+Dassault SystÃ¨mes,Code Injection
+Dassault SystÃ¨mes,Privilege Escalation
+Adobe,Improper Input Validation
+Microsoft,Deserialization
+Motex,Authentication Bypass
+Apple,Unspecified
+Kentico,Authentication Bypass
+Kentico,Authentication Bypass
+Microsoft,Privilege Escalation
+Oracle,Server-Side Request Forgery (SSRF)
+Adobe,Unspecified
+IGEL,Expired Cryptographic Key
+Microsoft,Untrusted Pointer Dereference
+Microsoft,Improper Access Control
+SKYSEA,Authentication Bypass
+Grafana Labs,Path Traversal / File Inclusion
+Synacor,Cross-Site Scripting (XSS)
+Linux,Out-of-Bounds Write
+Microsoft,Memory Corruption
+Microsoft,Privilege Escalation
+Microsoft,Out-of-Bounds Write
+Microsoft,Remote Code Execution
+Mozilla,Memory Corruption
+Oracle,Unspecified
+GNU,OS Command Injection
+Jenkins,Remote Code Execution
+Juniper,Authentication Bypass
+Samsung,Out-of-Bounds Write
+Smartbedded,OS Command Injection
+Sudo,Privilege Escalation
+Libraesva,OS Command Injection
+Fortra,Deserialization
+Cisco,Stack-Based Buffer Overflow
+Adminer,Server-Side Request Forgery (SSRF)
+Cisco,Missing Authorization
+Cisco,Buffer Overflow
+Google,Type Confusion
+Dassault SystÃ¨mes,Deserialization
+Linux,Race Condition
+Android,Use-After-Free
+Sitecore,Deserialization
+TP-Link,Authentication Bypass
+TP-Link,OS Command Injection
+TP-Link,Authentication Bypass
+Meta Platforms,Privilege Escalation
+Sangoma,Authentication Bypass
+Citrix,Memory Overflow
+Git,Link Following
+Citrix,Privilege Escalation
+Citrix,Deserialization
+Apple,Out-of-Bounds Write
+Trend Micro,OS Command Injection
+N-able,OS Command Injection
+N-able,Deserialization
+RARLAB,Path Traversal
+Microsoft,Remote Code Execution
+Microsoft,Memory Corruption
+D-Link,Information Disclosure
+D-Link,OS Command Injection
+D-Link,Download Without Integrity Check
+PaperCut,Cross-Site Request Forgery (CSRF)
+Cisco,Code Injection
+Cisco,Code Injection
+SysAid,XXE (XML External Entity)
+SysAid,XXE (XML External Entity)
+Google,Privilege Escalation
+CrushFTP,Authentication Bypass
+Microsoft,Code Injection
+Microsoft,Improper Authentication
+Microsoft,Deserialization
+Fortinet,SQL Injection
+Wing FTP Server,Null Byte Injection
+Citrix,Out-of-Bounds Read
+Synacor,Server-Side Request Forgery (SSRF)
+Rails,Path Traversal / File Inclusion
+PHP,OS Command Injection
+Looking Glass,Buffer Overflow
+Google,Type Confusion
+TeleMessage,Information Disclosure
+TeleMessage,Insecure Default Configuration
+Citrix,Buffer Overflow
+Fortinet,Hard-Coded Credential/Key
+D-Link,Path Traversal / File Inclusion
+AMI,Authentication Bypass
+Linux,Improper Ownership Management
+TP-Link,OS Command Injection
+Apple,Unspecified
+Microsoft,Path Traversal / File Inclusion
+Wazuh,Deserialization
+Roundcube,Cross-Site Scripting (XSS)
+Erlang,Authentication Bypass
+Google,Out-of-Bounds Read/Write
+Qualcomm,Privilege Escalation
+Qualcomm,Privilege Escalation
+Qualcomm,Use-After-Free
+ASUS,Authentication Bypass
+ConnectWise,Code Injection
+Craft CMS,Code Injection
+Craft CMS,Code Injection
+ASUS,OS Command Injection
+Samsung,Path Traversal / File Inclusion
+ZKTeco,Path Traversal / File Inclusion
+Synacor,Cross-Site Scripting (XSS)
+Srimax,Path Traversal / File Inclusion
+MDaemon,Cross-Site Scripting (XSS)
+Ivanti,Code Injection
+Ivanti,Authentication Bypass
+SAP,Deserialization
+DrayTek,OS Command Injection
+Fortinet,Stack-Based Buffer Overflow
+Microsoft,Use-After-Free
+Microsoft,Type Confusion
+Microsoft,Heap-Based Buffer Overflow
+Microsoft,Use-After-Free
+Microsoft,Use-After-Free
+TeleMessage,Hidden Functionality / Cleartext Storage
+GeoVision,OS Command Injection
+GeoVision,OS Command Injection
+FreeType,Out-of-Bounds Write
+Langflow,Authentication Bypass
+Commvault,Path Traversal / File Inclusion
+Yiiframework,Path Traversal / File Inclusion
+Apache,Security Feature Bypass
+SonicWall,OS Command Injection
+SAP,File Upload Abuse
+Broadcom,Code Injection
+Qualitia,Stack-Based Buffer Overflow
+Commvault,Unspecified
+Microsoft,Path Traversal / File Inclusion
+Apple,Arbitrary Read/Write
+Apple,Memory Corruption
+SonicWall,OS Command Injection
+Linux,Out-of-Bounds Read
+Linux,Out-of-Bounds Access
+Microsoft,Use-After-Free
+Gladinet,Deserialization
+CrushFTP,Authentication Bypass
+Ivanti,Stack-Based Buffer Overflow
+Apache,Path Traversal / File Inclusion
+Cisco,Hard-Coded Credential/Key
+Google,Privilege Escalation
+Sitecore,Deserialization
+Sitecore,Deserialization
+reviewdog,Embedded Malicious Code
+SAP,Path Traversal / File Inclusion
+NAKIVO,Path Traversal / File Inclusion
+Edimax,OS Command Injection
+tj-actions,Embedded Malicious Code
+Fortinet,Authentication Bypass
+Juniper,Code Injection
+Apple,Out-of-Bounds Write
+Microsoft,Heap-Based Buffer Overflow
+Microsoft,Out-of-Bounds Read
+Microsoft,Integer Overflow
+Microsoft,Information Disclosure
+Microsoft,Use-After-Free
+Microsoft,Security Feature Bypass
+Ivanti,Path Traversal / File Inclusion
+Ivanti,Path Traversal / File Inclusion
+Ivanti,Path Traversal / File Inclusion
+Advantive,File Upload Abuse
+Advantive,SQL Injection
+VMware,Out-of-Bounds Read
+VMware,Arbitrary Write
+VMware,Out-of-Bounds Write
+Linux,Uninitialized Resource Use
+Progress,Path Traversal / File Inclusion
+Microsoft,Privilege Escalation
+Hitachi Vantara,Code Injection
+Hitachi Vantara,Privilege Escalation
+Cisco,OS Command Injection
+Synacor,Cross-Site Scripting (XSS)
+Microsoft,Privilege Escalation
+Oracle,Deserialization
+Adobe,Deserialization
+Microsoft,Privilege Escalation
+Palo Alto Networks,Path Traversal / File Inclusion
+Craft CMS,Code Injection
+Palo Alto Networks,Authentication Bypass
+SonicWall,Authentication Bypass
+SimpleHelp,Path Traversal / File Inclusion
+Apple,Privilege Escalation
+Mitel,Argument Injection
+Zyxel,OS Command Injection
+Zyxel,OS Command Injection
+Microsoft,Heap-Based Buffer Overflow
+Microsoft,Link Following
+Trimble,Deserialization
+Sophos,Buffer Overflow
+Sophos,SQL Injection
+Microsoft,Improper Input Validation
+Audinate,DLL Sideloading
+7-Zip,Security Feature Bypass
+Linux,Out-of-Bounds Write
+Paessler,Path Traversal / File Inclusion
+Paessler,OS Command Injection
+Microsoft,Information Disclosure
+Apache,Forced Browsing
+Apple,Use-After-Free
+SonicWall,Deserialization
+JQuery,Cross-Site Scripting (XSS)
+Aviatrix,OS Command Injection
+Microsoft,Use-After-Free
+Microsoft,Use-After-Free
+Microsoft,Heap-Based Buffer Overflow
+Fortinet,Authentication Bypass
+Qlik,Privilege Escalation
+BeyondTrust,OS Command Injection
+Ivanti,Stack-Based Buffer Overflow
+Oracle,Unspecified
+Mitel,Path Traversal / File Inclusion
+Mitel,Path Traversal / File Inclusion

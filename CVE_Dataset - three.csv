@@ -1,0 +1,244 @@
+vendorProject,vulnerabilityType,Zero-Day?
+WatchGuard,Out-of-Bounds Write,Yes
+ASUS,Embedded Malicious Code (Supply Chain),Yes
+SonicWall,Privilege Escalation,Yes
+Cisco,Improper Input Validation,Yes
+Fortinet,Improper Verification of Cryptographic Signature,Yes
+Gladinet,Path Traversal / File Inclusion,Yes
+Apple,Use-After-Free,Yes
+Sierra Wireless,Unrestricted File Upload,No
+Google,Out-of-Bounds Memory Access,No
+OSGeo,XXE (XML External Entity),No
+RARLAB,Path Traversal / File Inclusion,No
+Microsoft,Use-After-Free,Yes
+D-Link,Buffer Overflow,No
+Array Networks,OS Command Injection,No
+Meta,Remote Code Execution (RCE),Yes
+OpenPLC,File Upload Abuse,No
+Android,Information Disclosure,No
+Android,Privilege Escalation,No
+OpenPLC,Cross-Site Scripting (XSS),No
+Oracle,Authentication Bypass,No
+Google,Type Confusion,Yes
+Fortinet,OS Command Injection,No
+Fortinet,Path Traversal / File Inclusion,No
+Gladinet,Privilege Escalation,No
+Microsoft,Race Condition,Yes
+WatchGuard,Out-of-Bounds Write,Yes
+Samsung,Out-of-Bounds Write,Yes
+CWP,OS Command Injection,No
+Gladinet,Information Disclosure,No
+Broadcom,Privilege Escalation,No
+XWiki,Code Injection,No
+Dassault SystÃ¨mes,Code Injection,No
+Dassault SystÃ¨mes,Privilege Escalation,No
+Adobe,Improper Input Validation,No
+Microsoft,Deserialization,No
+Motex,Authentication Bypass,No
+Apple,Unspecified,No
+Kentico,Authentication Bypass,No
+Kentico,Authentication Bypass,No
+Microsoft,Privilege Escalation,Yes
+Oracle,Server-Side Request Forgery (SSRF),No
+Adobe,Unspecified,No
+IGEL,Expired Cryptographic Key,No
+Microsoft,Untrusted Pointer Dereference,Yes
+Microsoft,Improper Access Control,Yes
+SKYSEA,Authentication Bypass,No
+Grafana Labs,Path Traversal / File Inclusion,No
+Synacor,Cross-Site Scripting (XSS),No
+Linux,Out-of-Bounds Write,No
+Microsoft,Memory Corruption,No
+Microsoft,Privilege Escalation,No
+Microsoft,Out-of-Bounds Write,No
+Microsoft,Remote Code Execution,No
+Mozilla,Memory Corruption,No
+Oracle,Unspecified,No
+GNU,OS Command Injection,No
+Jenkins,Remote Code Execution,No
+Juniper,Authentication Bypass,No
+Samsung,Out-of-Bounds Write,Yes
+Smartbedded,OS Command Injection,No
+Sudo,Privilege Escalation,No
+Libraesva,OS Command Injection,No
+Fortra,Deserialization,No
+Cisco,Stack-Based Buffer Overflow,No
+Adminer,Server-Side Request Forgery (SSRF),No
+Cisco,Missing Authorization,No
+Cisco,Buffer Overflow,No
+Google,Type Confusion,Yes
+Dassault SystÃ¨mes,Deserialization,No
+Linux,Race Condition,No
+Android,Use-After-Free,No
+Sitecore,Deserialization,No
+TP-Link,Authentication Bypass,No
+TP-Link,OS Command Injection,No
+TP-Link,Authentication Bypass,No
+Meta Platforms,Privilege Escalation,No
+Sangoma,Authentication Bypass,No
+Citrix,Memory Overflow,Yes
+Git,Link Following,No
+Citrix,Privilege Escalation,No
+Citrix,Deserialization,No
+Apple,Out-of-Bounds Write,Yes
+Trend Micro,OS Command Injection,No
+N-able,OS Command Injection,No
+N-able,Deserialization,No
+RARLAB,Path Traversal,No
+Microsoft,Remote Code Execution,No
+Microsoft,Memory Corruption,No
+D-Link,Information Disclosure,No
+D-Link,OS Command Injection,No
+D-Link,Download Without Integrity Check,No
+PaperCut,Cross-Site Request Forgery (CSRF),No
+Cisco,Code Injection,No
+Cisco,Code Injection,No
+SysAid,XXE (XML External Entity),No
+SysAid,XXE (XML External Entity),No
+Google,Privilege Escalation,Yes
+CrushFTP,Authentication Bypass,No
+Microsoft,Code Injection,Yes
+Microsoft,Improper Authentication,Yes
+Microsoft,Deserialization,Yes
+Fortinet,SQL Injection,No
+Wing FTP Server,Null Byte Injection,No
+Citrix,Out-of-Bounds Read,Yes
+Synacor,Server-Side Request Forgery (SSRF),No
+Rails,Path Traversal / File Inclusion,No
+PHP,OS Command Injection,No
+Looking Glass,Buffer Overflow,No
+Google,Type Confusion,Yes
+TeleMessage,Information Disclosure,Yes
+TeleMessage,Insecure Default Configuration,Yes
+Citrix,Buffer Overflow,Yes
+Fortinet,Hard-Coded Credential/Key,No
+D-Link,Path Traversal / File Inclusion,No
+AMI,Authentication Bypass,No
+Linux,Improper Ownership Management,No
+TP-Link,OS Command Injection,No
+Apple,Unspecified,Yes
+Microsoft,Path Traversal / File Inclusion,Yes
+Wazuh,Deserialization,No
+Roundcube,Cross-Site Scripting (XSS),No
+Erlang,Authentication Bypass,Yes
+Google,Out-of-Bounds Read/Write,Yes
+Qualcomm,Privilege Escalation,Yes
+Qualcomm,Privilege Escalation,Yes
+Qualcomm,Use-After-Free,Yes
+ASUS,Authentication Bypass,No
+ConnectWise,Code Injection,No
+Craft CMS,Code Injection,No
+Craft CMS,Code Injection,No
+ASUS,OS Command Injection,No
+Samsung,Path Traversal / File Inclusion,No
+ZKTeco,Path Traversal / File Inclusion,No
+Synacor,Cross-Site Scripting (XSS),No
+Srimax,Path Traversal / File Inclusion,No
+MDaemon,Cross-Site Scripting (XSS),No
+Ivanti,Code Injection,Yes
+Ivanti,Authentication Bypass,Yes
+SAP,Deserialization,Yes
+DrayTek,OS Command Injection,No
+Fortinet,Stack-Based Buffer Overflow,Yes
+Microsoft,Use-After-Free,Yes
+Microsoft,Type Confusion,Yes
+Microsoft,Heap-Based Buffer Overflow,Yes
+Microsoft,Use-After-Free,Yes
+Microsoft,Use-After-Free,Yes
+TeleMessage,Hidden Functionality / Cleartext Storage,Yes
+GeoVision,OS Command Injection,No
+GeoVision,OS Command Injection,No
+FreeType,Out-of-Bounds Write,Yes
+Langflow,Authentication Bypass,Yes
+Commvault,Path Traversal / File Inclusion,Yes
+Yiiframework,Path Traversal / File Inclusion,No
+Apache,Security Feature Bypass,No
+SonicWall,OS Command Injection,No
+SAP,File Upload Abuse,Yes
+Broadcom,Code Injection,No
+Qualitia,Stack-Based Buffer Overflow,No
+Commvault,Unspecified,Yes
+Microsoft,Path Traversal / File Inclusion,Yes
+Apple,Arbitrary Read/Write,Yes
+Apple,Memory Corruption,Yes
+SonicWall,OS Command Injection,No
+Linux,Out-of-Bounds Read,No
+Linux,Out-of-Bounds Access,No
+Microsoft,Use-After-Free,Yes
+Gladinet,Deserialization,Yes
+CrushFTP,Authentication Bypass,Yes
+Ivanti,Stack-Based Buffer Overflow,Yes
+Apache,Path Traversal / File Inclusion,Yes
+Cisco,Hard-Coded Credential/Key,No
+Google,Privilege Escalation,Yes
+Sitecore,Deserialization,No
+Sitecore,Deserialization,No
+reviewdog,Embedded Malicious Code,Yes
+SAP,Path Traversal / File Inclusion,No
+NAKIVO,Path Traversal / File Inclusion,No
+Edimax,OS Command Injection,No
+tj-actions,Embedded Malicious Code,Yes
+Fortinet,Authentication Bypass,Yes
+Juniper,Code Injection,Yes
+Apple,Out-of-Bounds Write,Yes
+Microsoft,Heap-Based Buffer Overflow,Yes
+Microsoft,Out-of-Bounds Read,Yes
+Microsoft,Integer Overflow,Yes
+Microsoft,Information Disclosure,Yes
+Microsoft,Use-After-Free,Yes
+Microsoft,Security Feature Bypass,Yes
+Ivanti,Path Traversal / File Inclusion,No
+Ivanti,Path Traversal / File Inclusion,No
+Ivanti,Path Traversal / File Inclusion,No
+Advantive,File Upload Abuse,No
+Advantive,SQL Injection,No
+VMware,Out-of-Bounds Read,Yes
+VMware,Arbitrary Write,Yes
+VMware,Out-of-Bounds Write,Yes
+Linux,Uninitialized Resource Use,No
+Progress,Path Traversal / File Inclusion,No
+Microsoft,Privilege Escalation,No
+Hitachi Vantara,Code Injection,No
+Hitachi Vantara,Privilege Escalation,No
+Cisco,OS Command Injection,No
+Synacor,Cross-Site Scripting (XSS),No
+Microsoft,Privilege Escalation,No
+Oracle,Deserialization,No
+Adobe,Deserialization,No
+Microsoft,Privilege Escalation,Yes
+Palo Alto Networks,Path Traversal / File Inclusion,Yes
+Craft CMS,Code Injection,No
+Palo Alto Networks,Authentication Bypass,Yes
+SonicWall,Authentication Bypass,No
+SimpleHelp,Path Traversal / File Inclusion,No
+Apple,Privilege Escalation,Yes
+Mitel,Argument Injection,No
+Zyxel,OS Command Injection,No
+Zyxel,OS Command Injection,No
+Microsoft,Heap-Based Buffer Overflow,Yes
+Microsoft,Link Following,Yes
+Trimble,Deserialization,No
+Sophos,Buffer Overflow,No
+Sophos,SQL Injection,No
+Microsoft,Improper Input Validation,No
+Audinate,DLL Sideloading,No
+7-Zip,Security Feature Bypass,No
+Linux,Out-of-Bounds Write,No
+Paessler,Path Traversal / File Inclusion,No
+Paessler,OS Command Injection,No
+Microsoft,Information Disclosure,No
+Apache,Forced Browsing,No
+Apple,Use-After-Free,Yes
+SonicWall,Deserialization,Yes
+JQuery,Cross-Site Scripting (XSS),No
+Aviatrix,OS Command Injection,No
+Microsoft,Use-After-Free,Yes
+Microsoft,Use-After-Free,Yes
+Microsoft,Heap-Based Buffer Overflow,Yes
+Fortinet,Authentication Bypass,No
+Qlik,Privilege Escalation,No
+BeyondTrust,OS Command Injection,No
+Ivanti,Stack-Based Buffer Overflow,Yes
+Oracle,Unspecified,No
+Mitel,Path Traversal / File Inclusion,No
+Mitel,Path Traversal / File Inclusion,No

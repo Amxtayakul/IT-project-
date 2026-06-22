@@ -1,0 +1,244 @@
+vendorProject,product,vulnerabilityName,vulnerabilityType,dateAdded,dueDate,incubationPeriod,Zero-Day?
+WatchGuard,Firebox,WatchGuard Firebox Out of Bounds Write Vulnerability,Out-of-Bounds Write,12 19 2025,12 26 2025,7,Yes
+ASUS,Live Update,ASUS Live Update Embedded Malicious Code Vulnerability,Embedded Malicious Code (Supply Chain),12 17 2025,01 07 2026,21,Yes
+SonicWall,SMA1000 appliance,SonicWall SMA1000 Missing Authorization Vulnerability,Privilege Escalation,12 17 2025,12 24 2025,7,Yes
+Cisco,Multiple Products,Cisco Multiple Products Improper Input Validation Vulnerability,Improper Input Validation,12 17 2025,12 24 2025,7,Yes
+Fortinet,Multiple Products,Fortinet Multiple Products Improper Verification of Cryptographic Signature Vulnerability,Improper Verification of Cryptographic Signature,12 16 2025,12 23 2025,7,Yes
+Gladinet,CentreStack and Triofox,Gladinet CentreStack and Triofox Hard Coded Cryptographic Vulnerability,Path Traversal / File Inclusion,12 15 2025,01 05 2026,21,Yes
+Apple,Multiple Products,Apple Multiple Products Use-After-Free WebKit Vulnerability,Use-After-Free,12 15 2025,01 05 2026,21,Yes
+Sierra Wireless,AirLink ALEOS,Sierra Wireless AirLink ALEOS Unrestricted Upload of File with Dangerous Type Vulnerability,Unrestricted File Upload,12 12 2025,01 02 2026,21,No
+Google,Chromium,Google Chromium Out of Bounds Memory Access Vulnerability,Out-of-Bounds Memory Access,12 12 2025,01 02 2026,21,No
+OSGeo,GeoServer,OSGeo GeoServer Improper Restriction of XML External Entity Reference Vulnerability,XXE (XML External Entity),12 11 2025,01 01 2026,21,No
+RARLAB,WinRAR,RARLAB WinRAR Path Traversal Vulnerability,Path Traversal / File Inclusion,12 9 2025,12 30 2025,21,No
+Microsoft,Windows,Microsoft Windows Use After Free Vulnerability,Use-After-Free,12 9 2025,12 30 2025,21,Yes
+D-Link,Routers,D-Link Routers Buffer Overflow Vulnerability,Buffer Overflow,12 8 2025,12 29 2025,21,No
+Array Networks,ArrayOS AG,Array Networks ArrayOS AG OS Command Injection Vulnerability,OS Command Injection,12 8 2025,12 29 2025,21,No
+Meta,React Server Components,Meta React Server Components Remote Code Execution Vulnerability,Remote Code Execution (RCE),12 5 2025,12 12 2025,7,Yes
+OpenPLC,ScadaBR,OpenPLC ScadaBR Unrestricted Upload of File with Dangerous Type Vulnerability,File Upload Abuse,12 3 2025,12 24 2025,21,No
+Android,Framework,Android Framework Information Disclosure Vulnerability,Information Disclosure,12 2 2025,12 23 2025,21,No
+Android,Framework,Android Framework Privilege Escalation Vulnerability,Privilege Escalation,12 2 2025,12 23 2025,21,No
+OpenPLC,ScadaBR,OpenPLC ScadaBR Cross-site Scripting Vulnerability,Cross-Site Scripting (XSS),11 28 2025,12 19 2025,21,No
+Oracle,Fusion Middleware,Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability,Authentication Bypass,11 21 2025,12 12 2025,21,No
+Google,Chromium V8,Google Chromium V8 Type Confusion Vulnerability,Type Confusion,11 19 2025,12 10 2025,21,Yes
+Fortinet,FortiWeb,Fortinet FortiWeb OS Command Injection Vulnerability,OS Command Injection,11 18 2025,11 25 2025,7,No
+Fortinet,FortiWeb,Fortinet FortiWeb Path Traversal Vulnerability,Path Traversal / File Inclusion,11 14 2025,11 21 2025,7,No
+Gladinet,Triofox,Gladinet Triofox Improper Access Control Vulnerability,Privilege Escalation,11 12 2025,12 3 2025,21,No
+Microsoft,Windows,Microsoft Windows Race Condition Vulnerability,Race Condition,11 12 2025,12 3 2025,21,Yes
+WatchGuard,Firebox,WatchGuard Firebox Out-of-Bounds Write Vulnerability,Out-of-Bounds Write,11 12 2025,12 3 2025,21,Yes
+Samsung,Mobile Devices,Samsung Mobile Devices Out-of-Bounds Write Vulnerability,Out-of-Bounds Write,11 10 2025,12 1 2025,21,Yes
+CWP,Control Web Panel,CWP Control Web Panel OS Command Injection Vulnerability,OS Command Injection,11 4 2025,11 25 2025,21,No
+Gladinet,CentreStack and Triofox,Gladinet CentreStack and Triofox Files or Directories Accessible to External Parties Vulnerability,Information Disclosure,11 4 2025,11 25 2025,21,No
+Broadcom,VMware Aria Operations and VMware Tools,Broadcom VMware Aria Operations and VMware Tools Privilege Defined with Unsafe Actions Vulnerability,Privilege Escalation,10 30 2025,11 20 2025,21,No
+XWiki,Platform,XWiki Platform Eval Injection Vulnerability,Code Injection,10 30 2025,11 20 2025,21,No
+Dassault SystÃ¨mes,DELMIA Apriso,Dassault SystÃ¨mes DELMIA Apriso Code Injection Vulnerability,Code Injection,10 28 2025,11 18 2025,21,No
+Dassault SystÃ¨mes,DELMIA Apriso,Dassault SystÃ¨mes DELMIA Apriso Missing Authorization Vulnerability,Privilege Escalation,10 28 2025,11 18 2025,21,No
+Adobe,Commerce andâ€¯Magento,Adobe Commerce andâ€¯Magento Improper Input Validation Vulnerability,Improper Input Validation,10 24 2025,11 14 2025,21,No
+Microsoft,Windows,Microsoft Windows Server Update Service (WSUS) Deserialization of Untrusted Data Vulnerability,Deserialization,10 24 2025,11 14 2025,21,No
+Motex,LANSCOPE Endpoint Manager,Motex LANSCOPE Endpoint Manager Improper Verification of Source of a Communication Channel Vulnerability,Authentication Bypass,10 22 2025,11 12 2025,21,No
+Apple,Multiple Products,Apple Multiple Products Unspecified Vulnerability,Unspecified,10 20 2025,11 10 2025,21,No
+Kentico,Xperience CMS,Kentico Xperience CMS Authentication Bypass Using an Alternate Path or Channel Vulnerability,Authentication Bypass,10 20 2025,11 10 2025,21,No
+Kentico,Xperience CMS,Kentico Xperience CMS Authentication Bypass Using an Alternate Path or Channel Vulnerability,Authentication Bypass,10 20 2025,11 10 2025,21,No
+Microsoft,Windows,Microsoft Windows SMB Client Improper Access Control Vulnerability,Privilege Escalation,10 20 2025,11 10 2025,21,Yes
+Oracle,E-Business Suite,Oracle E-Business Suite Server-Side Request Forgery (SSRF) Vulnerability,Server-Side Request Forgery (SSRF),10 20 2025,11 10 2025,21,No
+Adobe,Experience Manager (AEM) Forms,Adobe Experience Manager Forms Code Execution Vulnerability,Unspecified,10 15 2025,11 5 2025,21,No
+IGEL,IGEL OS,IGEL OS Use of a Key Past its Expiration Date Vulnerability,Expired Cryptographic Key,10 14 2025,11 4 2025,21,No
+Microsoft,Windows,Microsoft Windows Untrusted Pointer Dereference Vulnerability,Untrusted Pointer Dereference,10 14 2025,11 4 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Improper Access Control Vulnerability,Improper Access Control,10 14 2025,11 4 2025,21,Yes
+SKYSEA,Client View,SKYSEA Client View Improper Authentication Vulnerability,Authentication Bypass,10 14 2025,11 4 2025,21,No
+Grafana Labs,Grafana,Grafana Path Traversal Vulnerability,Path Traversal / File Inclusion,10 9 2025,10 30 2025,21,No
+Synacor,Zimbra Collaboration Suite (ZCS),Synacor Zimbra Collaboration Suite (ZCS) Cross-site Scripting Vulnerability,Cross-Site Scripting (XSS),10 7 2025,10 28 2025,21,No
+Linux,Kernel,Linux Kernel Heap Out-of-Bounds Write Vulnerability,Out-of-Bounds Write,10 6 2025,10 27 2025,21,No
+Microsoft,Internet Explorer,Microsoft Internet Explorer Uninitialized Memory Corruption Vulnerability,Memory Corruption,10 6 2025,10 27 2025,21,No
+Microsoft,Windows,Microsoft Windows Privilege Escalation Vulnerability,Privilege Escalation,10 6 2025,10 27 2025,21,No
+Microsoft,Windows,Microsoft Windows Out-of-Bounds Write Vulnerability,Out-of-Bounds Write,10 6 2025,10 27 2025,21,No
+Microsoft,Windows,Microsoft Windows Remote Code Execution Vulnerability,Remote Code Execution,10 6 2025,10 27 2025,21,No
+Mozilla,Multiple Products,Mozilla Multiple Products Remote Code Execution Vulnerability,Memory Corruption,10 6 2025,10 27 2025,21,No
+Oracle,E-Business Suite,Oracle E-Business Suite Unspecified Vulnerability,Unspecified,10 6 2025,10 27 2025,21,No
+GNU,GNU Bash,GNU Bash OS Command Injection Vulnerability,OS Command Injection,10 2 2025,10 23 2025,21,No
+Jenkins,Jenkins,Jenkins Remote Code Execution Vulnerability,Remote Code Execution,10 2 2025,10 23 2025,21,No
+Juniper,ScreenOS,Juniper ScreenOS Improper Authentication Vulnerability,Authentication Bypass,10 2 2025,10 23 2025,21,No
+Samsung,Mobile Devices,Samsung Mobile Devices Out-of-Bounds Write Vulnerability,Out-of-Bounds Write,10 2 2025,10 23 2025,21,Yes
+Smartbedded,Meteobridge,Smartbedded Meteobridge Command Injection Vulnerability,OS Command Injection,10 2 2025,10 23 2025,21,No
+Sudo,Sudo,Sudo Inclusion of Functionality from Untrusted Control Sphere Vulnerability,Privilege Escalation,09 29 2025,10 20 2025,21,No
+Libraesva,Email Security Gateway,Libraesva Email Security Gateway Command Injection Vulnerability,OS Command Injection,09 29 2025,10 20 2025,21,No
+Fortra,GoAnywhere MFT,Fortra GoAnywhere MFT Deserialization of Untrusted Data Vulnerability,Deserialization,09 29 2025,10 20 2025,21,No
+Cisco,IOS and IOS XE,Cisco IOS and IOS XE Software SNMP Denial of Service and Remote Code Execution Vulnerability,Stack-Based Buffer Overflow,09 29 2025,10 20 2025,21,No
+Adminer,Adminer,Adminer Server-Side Request Forgery Vulnerability,Server-Side Request Forgery (SSRF),09 29 2025,10 20 2025,21,No
+Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability,Missing Authorization,09 25 2025,09 26 2025,1,No
+Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Buffer Overflow Vulnerability,Buffer Overflow,09 25 2025,09 26 2025,1,No
+Google,Chromium V8,Google Chromium V8 Type Confusion Vulnerability,Type Confusion,09 23 2025,10 14 2025,21,Yes
+Dassault SystÃ¨mes,DELMIA Apriso,Dassault SystÃ¨mes DELMIA Apriso Deserialization of Untrusted Data Vulnerability,Deserialization,09 11 2025,10 2 2025,21,No
+Linux,Kernel,Linux Kernel Time-of-Check Time-of-Use (TOCTOU) Race Condition Vulnerability,Race Condition,09 04 2025,09 25 2025,21,No
+Android,Runtime,Android Runtime Use-After-Free Vulnerability,Use-After-Free,09 04 2025,09 25 2025,21,No
+Sitecore,Multiple Products,Sitecore Multiple Products Deserialization of Untrusted Data Vulnerability,Deserialization,09 04 2025,09 25 2025,21,No
+TP-Link,TL-WR841N,TP-Link TL-WR841N Authentication Bypass by Spoofing Vulnerability,Authentication Bypass,09 03 2025,09 24 2025,21,No
+TP-Link,Multiple Routers,TP-Link Archer C7(EU) and TL-WR841N/ND(MS) OS Command Injection Vulnerability,OS Command Injection,09 03 2025,09 24 2025,21,No
+TP-Link,TL-WA855RE,TP-link TL-WA855RE Missing Authentication for Critical Function Vulnerability,Authentication Bypass,09 02 2025,09 23 2025,21,No
+Meta Platforms,WhatsApp,Meta Platforms WhatsApp Incorrect Authorization Vulnerability,Privilege Escalation,09 02 2025,09 23 2025,21,No
+Sangoma,FreePBX,Sangoma FreePBX Authentication Bypass Vulnerability,Authentication Bypass,08 29 2025,09 19 2025,21,No
+Citrix,NetScaler,Citrix NetScaler Memory Overflow Vulnerability,Memory Overflow,08 26 2025,08 28 2025,2,Yes
+Git,Git,Git Link Following Vulnerability,Link Following,08 25 2025,09 15 2025,21,No
+Citrix,Session Recording,Citrix Session Recording Improper Privilege Management Vulnerability,Privilege Escalation,08 25 2025,09 15 2025,21,No
+Citrix,Session Recording,Citrix Session Recording Deserialization of Untrusted Data Vulnerability,Deserialization,08 25 2025,09 15 2025,21,No
+Apple,"iOS, iPadOS, and macOS","Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability",Out-of-Bounds Write,08 21 2025,09 11 2025,21,Yes
+Trend Micro,Apex One,Trend Micro Apex One OS Command Injection Vulnerability,OS Command Injection,08 18 2025,09 08 2025,21,No
+N-able,N-Central,N-able N-Central Command Injection Vulnerability,OS Command Injection,08 13 2025,08 20 2025,7,No
+N-able,N-Central,N-able N-Central Insecure Deserialization Vulnerability,Deserialization,08 13 2025,08 20 2025,7,No
+RARLAB,WinRAR,RARLAB WinRAR Path Traversal Vulnerability,Path Traversal,08 12 2025,09 02 2025,21,No
+Microsoft,Office,Microsoft Office Excel Remote Code Execution Vulnerability,Remote Code Execution,08 12 2025,09 02 2025,21,No
+Microsoft,Internet Explorer,Microsoft Internet Explorer Resource Management Errors Vulnerability,Memory Corruption,08 12 2025,09 02 2025,21,No
+D-Link,DCS-2530L and DCS-2670L Devices,D-Link DCS-2530L and DCS-2670L Devices Unspecified Vulnerability,Information Disclosure,08 05 2025,08 26 2025,21,No
+D-Link,DCS-2530L and DCS-2670L Devices,D-Link DCS-2530L and DCS-2670L Command Injection Vulnerability,OS Command Injection,08 05 2025,08 26 2025,21,No
+D-Link,DNR-322L,D-Link DNR-322L Download of Code Without Integrity Check Vulnerability,Download Without Integrity Check,08 05 2025,08 26 2025,21,No
+PaperCut,NG/MF,PaperCut NG/MF Cross-Site Request Forgery (CSRF) Vulnerability,Cross-Site Request Forgery (CSRF),07 28 2025,08 18 2025,21,No
+Cisco,Identity Services Engine,Cisco Identity Services Engine Injection Vulnerability,Code Injection,07 28 2025,08 18 2025,21,No
+Cisco,Identity Services Engine,Cisco Identity Services Engine Injection Vulnerability,Code Injection,07 28 2025,08 18 2025,21,No
+SysAid,SysAid On-Prem,SysAid On-Prem Improper Restriction of XML External Entity Reference Vulnerability,XXE (XML External Entity),07 22 2025,08 12 2025,21,No
+SysAid,SysAid On-Prem,SysAid On-Prem Improper Restriction of XML External Entity Reference Vulnerability,XXE (XML External Entity),07 22 2025,08 12 2025,21,No
+Google,Chromium,Google Chromium ANGLE and GPU Improper Input Validation Vulnerability,Privilege Escalation,07 22 2025,08 12 2025,21,Yes
+CrushFTP,CrushFTP,CrushFTP Unprotected Alternate Channel Vulnerability,Authentication Bypass,07 22 2025,08 12 2025,21,No
+Microsoft,SharePoint,Microsoft SharePoint Code Injection Vulnerability,Code Injection,07 22 2025,07 23 2025,1,Yes
+Microsoft,SharePoint,Microsoft SharePoint Improper Authentication Vulnerability,Improper Authentication,07 22 2025,07 23 2025,1,Yes
+Microsoft,SharePoint,Microsoft SharePoint Deserialization of Untrusted Data Vulnerability,Deserialization,07 20 2025,07 21 2025,1,Yes
+Fortinet,FortiWeb,Fortinet FortiWeb SQL Injection Vulnerability,SQL Injection,07 18 2025,08 08 2025,21,No
+Wing FTP Server,Wing FTP Server,Wing FTP Server Improper Neutralization of Null Byte or NUL Character Vulnerability,Null Byte Injection,07 14 2025,08 04 2025,21,No
+Citrix,NetScaler ADC and Gateway,Citrix NetScaler ADC and Gateway Out-of-Bounds Read Vulnerability,Out-of-Bounds Read,07 10 2025,07 11 2025,1,Yes
+Synacor,Zimbra Collaboration Suite (ZCS),Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery (SSRF) Vulnerability,Server-Side Request Forgery (SSRF),07 07 2025,07 28 2025,21,No
+Rails,Ruby on Rails,Rails Ruby on Rails Path Traversal Vulnerability,Path Traversal / File Inclusion,07 07 2025,07 28 2025,21,No
+PHP,PHPMailer,PHPMailer Command Injection Vulnerability,OS Command Injection,07 07 2025,07 28 2025,21,No
+Looking Glass,Multi-Router Looking Glass (MRLG),Multi-Router Looking Glass (MRLG) Buffer Overflow Vulnerability,Buffer Overflow,07 07 2025,07 28 2025,21,No
+Google,Chromium V8,Google Chromium V8 Type Confusion Vulnerability,Type Confusion,07 02 2025,07 23 2025,21,Yes
+TeleMessage,TM SGNL,TeleMessage TM SGNL Exposure of Core Dump File to an Unauthorized Control Sphere Vulnerability,Information Disclosure,07 01 2025,07 22 2025,21,Yes
+TeleMessage,TM SGNL,TeleMessage TM SGNL Initialization of a Resource with an Insecure Default Vulnerability,Insecure Default Configuration,07 01 2025,07 22 2025,21,Yes
+Citrix,NetScaler ADC and Gateway,Citrix NetScaler ADC and Gateway Buffer Overflow Vulnerability,Buffer Overflow,06 30 2025,07 21 2025,21,Yes
+Fortinet,FortiOS,Fortinet FortiOS Use of Hard-Coded Credentials Vulnerability,Hard-Coded Credential/Key,06 25 2025,07 16 2025,21,No
+D-Link,DIR-859 Router,D-Link DIR-859 Router Path Traversal Vulnerability,Path Traversal / File Inclusion,06 25 2025,07 16 2025,21,No
+AMI,MegaRAC SPx,AMI MegaRAC SPx Authentication Bypass by Spoofing Vulnerability,Authentication Bypass,06 25 2025,07 16 2025,21,No
+Linux,Kernel,Linux Kernel Improper Ownership Management Vulnerability,Improper Ownership Management,06 17 2025,07 08 2025,21,No
+TP-Link,Multiple Routers,TP-Link Multiple Routers Command Injection Vulnerability,OS Command Injection,06 16 2025,07 07 2025,21,No
+Apple,Multiple Products,Apple Multiple Products Unspecified Vulnerability,Unspecified,06 16 2025,07 07 2025,21,Yes
+Microsoft,Windows,Microsoft Windows External Control of File Name or Path Vulnerability,Path Traversal / File Inclusion,06 10 2025,07 01 2025,21,Yes
+Wazuh,Wazuh Server,Wazuh Server Deserialization of Untrusted Data Vulnerability,Deserialization,06 10 2025,07 01 2025,21,No
+Roundcube,Webmail,RoundCube Webmail Cross-Site Scripting Vulnerability,Cross-Site Scripting (XSS),06 09 2025,06 30 2025,21,No
+Erlang,Erlang/OTP,Erlang Erlang/OTP SSH Server Missing Authentication for Critical Function Vulnerability,Authentication Bypass,06 09 2025,06 30 2025,21,Yes
+Google,Chromium V8,Google Chromium V8 Out-of-Bounds Read and Write Vulnerability,Out-of-Bounds Read/Write,06 05 2025,06 26 2025,21,Yes
+Qualcomm,Multiple Chipsets,Qualcomm Multiple Chipsets Incorrect Authorization Vulnerability,Privilege Escalation,06 03 2025,06 24 2025,21,Yes
+Qualcomm,Multiple Chipsets,Qualcomm Multiple Chipsets Incorrect Authorization Vulnerability,Privilege Escalation,06 03 2025,06 24 2025,21,Yes
+Qualcomm,Multiple Chipsets,Qualcomm Multiple Chipsets Use-After-Free Vulnerability,Use-After-Free,06 03 2025,06 24 2025,21,Yes
+ASUS,Routers,ASUS Routers Improper Authentication Vulnerability,Authentication Bypass,06 02 2025,06 23 2025,21,No
+ConnectWise,ScreenConnect,ConnectWise ScreenConnect Improper Authentication Vulnerability,Code Injection,06 02 2025,06 23 2025,21,No
+Craft CMS,Craft CMS,Craft CMS External Control of Assumed-Immutable Web Parameter Vulnerability,Code Injection,06 02 2025,06 23 2025,21,No
+Craft CMS,Craft CMS,Craft CMS Code Injection Vulnerability,Code Injection,06 02 2025,06 23 2025,21,No
+ASUS,RT-AX55 Routers,ASUS RT-AX55 Routers OS Command Injection Vulnerability,OS Command Injection,06 02 2025,06 23 2025,21,No
+Samsung,MagicINFO 9 Server,Samsung MagicINFO 9 Server Path Traversal Vulnerability,Path Traversal / File Inclusion,05 22 2025,06 12 2025,21,No
+ZKTeco,BioTime,ZKTeco BioTime Path Traversal Vulnerability,Path Traversal / File Inclusion,05 19 2025,06 09 2025,21,No
+Synacor,Zimbra Collaboration Suite (ZCS),Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability,Cross-Site Scripting (XSS),05 19 2025,06 09 2025,21,No
+Srimax,Output Messenger,Srimax Output Messenger Directory Traversal Vulnerability,Path Traversal / File Inclusion,05 19 2025,06 09 2025,21,No
+MDaemon,Email Server,MDaemon Email Server Cross-Site Scripting (XSS) Vulnerability,Cross-Site Scripting (XSS),05 19 2025,06 09 2025,21,No
+Ivanti,Endpoint Manager Mobile (EPMM),Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability,Code Injection,05 19 2025,06 09 2025,21,Yes
+Ivanti,Endpoint Manager Mobile (EPMM),Ivanti Endpoint Manager Mobile (EPMM) Authentication Bypass Vulnerability,Authentication Bypass,05 19 2025,06 09 2025,21,Yes
+SAP,NetWeaver,SAP NetWeaver Deserialization Vulnerability,Deserialization,05 15 2025,06 05 2025,21,Yes
+DrayTek,Vigor Routers,DrayTek Vigor Routers OS Command Injection Vulnerability,OS Command Injection,05 15 2025,06 05 2025,21,No
+Fortinet,Multiple Products,Fortinet Multiple Products Stack-Based Buffer Overflow Vulnerability,Stack-Based Buffer Overflow,05 14 2025,06 04 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability,Use-After-Free,05 13 2025,06 03 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Scripting Engine Type Confusion Vulnerability,Type Confusion,05 13 2025,06 03 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Common Log File System (CLFS) Driver Heap-Based Buffer Overflow Vulnerability,Heap-Based Buffer Overflow,05 13 2025,06 03 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability,Use-After-Free,05 13 2025,06 03 2025,21,Yes
+Microsoft,Windows,Microsoft Windows DWM Core Library Use-After-Free Vulnerability,Use-After-Free,05 13 2025,06 03 2025,21,Yes
+TeleMessage,TM SGNL,TeleMessage TM SGNL Hidden Functionality Vulnerability,Hidden Functionality / Cleartext Storage,05 12 2025,06 02 2025,21,Yes
+GeoVision,Multiple Devices,GeoVision Devices OS Command Injection Vulnerability,OS Command Injection,05 07 2025,05 28 2025,21,No
+GeoVision,Multiple Devices,GeoVision Devices OS Command Injection Vulnerability,OS Command Injection,05 07 2025,05 28 2025,21,No
+FreeType,FreeType,FreeType Out-of-Bounds Write Vulnerability,Out-of-Bounds Write,05 06 2025,05 27 2025,21,Yes
+Langflow,Langflow,Langflow Missing Authentication Vulnerability,Authentication Bypass,05 05 2025,05 26 2025,21,Yes
+Commvault,Command Center,Commvault Command Center Path Traversal Vulnerability,Path Traversal / File Inclusion,05 02 2025,05 23 2025,21,Yes
+Yiiframework,Yii,Yiiframework Yii Improper Protection of Alternate Path Vulnerability,Path Traversal / File Inclusion,05 02 2025,05 23 2025,21,No
+Apache,HTTP Server,Apache HTTP Server Improper Escaping of Output Vulnerability,Security Feature Bypass,05 01 2025,05 22 2025,21,No
+SonicWall,SMA100 Appliances,SonicWall SMA100 Appliances OS Command Injection Vulnerability,OS Command Injection,05 01 2025,05 22 2025,21,No
+SAP,NetWeaver,SAP NetWeaver Unrestricted File Upload Vulnerability,File Upload Abuse,04 29 2025,05 20 2025,21,Yes
+Broadcom,Brocade Fabric OS,Broadcom Brocade Fabric OS Code Injection Vulnerability,Code Injection,04 28 2025,05 19 2025,21,No
+Qualitia,Active! Mail,Qualitia Active! Mail Stack-Based Buffer Overflow Vulnerability,Stack-Based Buffer Overflow,04 28 2025,05 19 2025,21,No
+Commvault,Web Server,Commvault Web Server Unspecified Vulnerability,Unspecified,04 28 2025,05 19 2025,21,Yes
+Microsoft,Windows,Microsoft Windows NTLM Hash Disclosure Spoofing Vulnerability,Path Traversal / File Inclusion,04 17 2025,05 08 2025,21,Yes
+Apple,Multiple Products,Apple Multiple Products Arbitrary Read and Write Vulnerability,Arbitrary Read/Write,04 17 2025,05 08 2025,21,Yes
+Apple,Multiple Products,Apple Multiple Products Memory Corruption Vulnerability,Memory Corruption,04 17 2025,05 08 2025,21,Yes
+SonicWall,SMA100 Appliances,SonicWall SMA100 Appliances OS Command Injection Vulnerability,OS Command Injection,04 16 2025,05 07 2025,21,No
+Linux,Kernel,Linux Kernel Out-of-Bounds Read Vulnerability,Out-of-Bounds Read,04 09 2025,04 30 2025,21,No
+Linux,Kernel,Linux Kernel Out-of-Bounds Access Vulnerability,Out-of-Bounds Access,04 09 2025,04 30 2025,21,No
+Microsoft,Windows,Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability,Use-After-Free,04 08 2025,04 29 2025,21,Yes
+Gladinet,CentreStack,Gladinet CentreStack and Triofox Use of Hard-coded Cryptographic Key Vulnerability,Deserialization,04 08 2025,04 29 2025,21,Yes
+CrushFTP,CrushFTP,CrushFTP Authentication Bypass Vulnerability,Authentication Bypass,04 07 2025,04 28 2025,21,Yes
+Ivanti,"Connect Secure, Policy Secure, and ZTA Gateways","Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability",Stack-Based Buffer Overflow,04 04 2025,04 11 2025,7,Yes
+Apache,Tomcat,Apache Tomcat Path Equivalence Vulnerability,Path Traversal / File Inclusion,04 01 2025,04 22 2025,21,Yes
+Cisco,Smart Licensing Utility,Cisco Smart Licensing Utility Static Credential Vulnerability,Hard-Coded Credential/Key,03 31 2025,04 21 2025,21,No
+Google,Chromium Mojo,Google Chromium Mojo Sandbox Escape Vulnerability,Privilege Escalation,03 27 2025,04 17 2025,21,Yes
+Sitecore,CMS and Experience Platform (XP),Sitecore CMS and Experience Platform (XP) Deserialization Vulnerability,Deserialization,03 26 2025,04 16 2025,21,No
+Sitecore,CMS and Experience Platform (XP),Sitecore CMS and Experience Platform (XP) Deserialization Vulnerability,Deserialization,03 26 2025,04 16 2025,21,No
+reviewdog,action-setup GitHub Action,reviewdog/action-setup GitHub Action Embedded Malicious Code Vulnerability,Embedded Malicious Code,03 24 2025,04 14 2025,21,Yes
+SAP,NetWeaver,SAP NetWeaver Directory Traversal Vulnerability,Path Traversal / File Inclusion,03 19 2025,04 09 2025,21,No
+NAKIVO,Backup and Replication,NAKIVO Backup and Replication Absolute Path Traversal Vulnerability,Path Traversal / File Inclusion,03 19 2025,04 09 2025,21,No
+Edimax,IC-7100 IP Camera,Edimax IC-7100 IP Camera OS Command Injection Vulnerability,OS Command Injection,03 19 2025,04 09 2025,21,No
+tj-actions,changed-files GitHub Action,tj-actions/changed-files GitHub Action Embedded Malicious Code Vulnerability,Embedded Malicious Code,03 18 2025,04 08 2025,21,Yes
+Fortinet,FortiOS and FortiProxy,Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability,Authentication Bypass,03 18 2025,04 08 2025,21,Yes
+Juniper,Junos OS,Juniper Junos OS Improper Isolation or Compartmentalization Vulnerability,Code Injection,03 13 2025,04 03 2025,21,Yes
+Apple,Multiple Products,Apple Multiple Products WebKit Out-of-Bounds Write Vulnerability,Out-of-Bounds Write,03 13 2025,04 03 2025,21,Yes
+Microsoft,Windows,Microsoft Windows NTFS Heap-Based Buffer Overflow Vulnerability,Heap-Based Buffer Overflow,03 11 2025,04 01 2025,21,Yes
+Microsoft,Windows,Microsoft Windows NTFS Out-Of-Bounds Read Vulnerability,Out-of-Bounds Read,03 11 2025,04 01 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Fast FAT File System Driver Integer Overflow Vulnerability,Integer Overflow,03 11 2025,04 01 2025,21,Yes
+Microsoft,Windows,Microsoft Windows NTFS Information Disclosure Vulnerability,Information Disclosure,03 11 2025,04 01 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Win32k Use-After-Free Vulnerability,Use-After-Free,03 11 2025,04 01 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Management Console (MMC) Improper Neutralization Vulnerability,Security Feature Bypass,03 11 2025,04 01 2025,21,Yes
+Ivanti,Endpoint Manager (EPM),Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability,Path Traversal / File Inclusion,03 10 2025,03 31 2025,21,No
+Ivanti,Endpoint Manager (EPM),Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability,Path Traversal / File Inclusion,03 10 2025,03 31 2025,21,No
+Ivanti,Endpoint Manager (EPM),Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability,Path Traversal / File Inclusion,03 10 2025,03 31 2025,21,No
+Advantive,VeraCore,Advantive VeraCore Unrestricted File Upload Vulnerability,File Upload Abuse,03 10 2025,03 31 2025,21,No
+Advantive,VeraCore,Advantive VeraCore SQL Injection Vulnerability,SQL Injection,03 10 2025,03 31 2025,21,No
+VMware,"ESXi, Workstation, and Fusion","VMware ESXi, Workstation, and Fusion Information Disclosure Vulnerability",Out-of-Bounds Read,03 04 2025,03 25 2025,21,Yes
+VMware,ESXi,VMware ESXi Arbitrary Write Vulnerability,Arbitrary Write,03 04 2025,03 25 2025,21,Yes
+VMware,ESXi and Workstation,VMware ESXi and Workstation TOCTOU Race Condition Vulnerability,Out-of-Bounds Write,03 04 2025,03 25 2025,21,Yes
+Linux,Kernel,Linux Kernel Use of Uninitialized Resource Vulnerability,Uninitialized Resource Use,03 04 2025,03 25 2025,21,No
+Progress,WhatsUp Gold,Progress WhatsUp Gold Path Traversal Vulnerability,Path Traversal / File Inclusion,03 03 2025,03 24 2025,21,No
+Microsoft,Windows,Microsoft Windows Win32k Improper Resource Shutdown or Release Vulnerability,Privilege Escalation,03 03 2025,03 24 2025,21,No
+Hitachi Vantara,Pentaho Business Analytics (BA) Server,Hitachi Vantara Pentaho BA Server Special Element Injection Vulnerability,Code Injection,03 03 2025,03 24 2025,21,No
+Hitachi Vantara,Pentaho Business Analytics (BA) Server,Hitachi Vantara Pentaho BA Server Authorization Bypass Vulnerability,Privilege Escalation,03 03 2025,03 24 2025,21,No
+Cisco,Small Business RV Series Routers,Cisco Small Business RV Series Routers Command Injection Vulnerability,OS Command Injection,03 03 2025,03 24 2025,21,No
+Synacor,Zimbra Collaboration Suite (ZCS),Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability,Cross-Site Scripting (XSS),02 25 2025,03 18 2025,21,No
+Microsoft,Partner Center,Microsoft Partner Center Improper Access Control Vulnerability,Privilege Escalation,02 25 2025,03 18 2025,21,No
+Oracle,Agile Product Lifecycle Management (PLM),Oracle Agile Product Lifecycle Management (PLM) Deserialization Vulnerability,Deserialization,02 24 2025,03 17 2025,21,No
+Adobe,ColdFusion,Adobe ColdFusion Deserialization Vulnerability,Deserialization,02 24 2025,03 17 2025,21,No
+Microsoft,Power Pages,Microsoft Power Pages Improper Access Control Vulnerability,Privilege Escalation,02 21 2025,03 14 2025,21,Yes
+Palo Alto Networks,PAN-OS,Palo Alto Networks PAN-OS File Read Vulnerability,Path Traversal / File Inclusion,02 20 2025,03 13 2025,21,Yes
+Craft CMS,Craft CMS,Craft CMS Code Injection Vulnerability,Code Injection,02 20 2025,03 13 2025,21,No
+Palo Alto Networks,PAN-OS,Palo Alto Networks PAN-OS Authentication Bypass Vulnerability,Authentication Bypass,02 18 2025,03 11 2025,21,Yes
+SonicWall,SonicOS,SonicWall SonicOS SSLVPN Improper Authentication Vulnerability,Authentication Bypass,02 18 2025,03 11 2025,21,No
+SimpleHelp,SimpleHelp,SimpleHelp Path Traversal Vulnerability,Path Traversal / File Inclusion,02 13 2025,03 06 2025,21,No
+Apple,iOS and iPadOS,Apple iOS and iPadOS Incorrect Authorization Vulnerability,Privilege Escalation,02 12 2025,03 05 2025,21,Yes
+Mitel,SIP Phones,Mitel SIP Phones Argument Injection Vulnerability,Argument Injection,02 12 2025,03 05 2025,21,No
+Zyxel,DSL CPE Devices,Zyxel DSL CPE OS Command Injection Vulnerability,OS Command Injection,02 11 2025,03 04 2025,21,No
+Zyxel,DSL CPE Devices,Zyxel DSL CPE OS Command Injection Vulnerability,OS Command Injection,02 11 2025,03 04 2025,21,No
+Microsoft,Windows,Microsoft Windows Ancillary Function Driver for WinSock Heap-Based Buffer Overflow Vulnerability,Heap-Based Buffer Overflow,02 11 2025,03 04 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Storage Link Following Vulnerability,Link Following,02 11 2025,03 04 2025,21,Yes
+Trimble,Cityworks,Trimble Cityworks Deserialization Vulnerability,Deserialization,02 07 2025,02 28 2025,21,No
+Sophos,XG Firewall,Sophos XG Firewall Buffer Overflow Vulnerability,Buffer Overflow,02 06 2025,02 27 2025,21,No
+Sophos,CyberoamOS,CyberoamOS (CROS) SQL Injection Vulnerability,SQL Injection,02 06 2025,02 27 2025,21,No
+Microsoft,Office Outlook,Microsoft Outlook Improper Input Validation Vulnerability,Improper Input Validation,02 06 2025,02 27 2025,21,No
+Audinate,Dante Discovery,Dante Discovery Process Control Vulnerability,DLL Sideloading,02 06 2025,02 27 2025,21,No
+7-Zip,7-Zip,7-Zip Mark of the Web Bypass Vulnerability,Security Feature Bypass,02 06 2025,02 27 2025,21,No
+Linux,Kernel,Linux Kernel Out-of-Bounds Write Vulnerability,Out-of-Bounds Write,02 05 2025,02 26 2025,21,No
+Paessler,PRTG Network Monitor,Paessler PRTG Network Monitor Local File Inclusion Vulnerability,Path Traversal / File Inclusion,02 04 2025,02 25 2025,21,No
+Paessler,PRTG Network Monitor,Paessler PRTG Network Monitor OS Command Injection Vulnerability,OS Command Injection,02 04 2025,02 25 2025,21,No
+Microsoft,.NET Framework,Microsoft .NET Framework Information Disclosure Vulnerability,Information Disclosure,02 04 2025,02 25 2025,21,No
+Apache,OFBiz,Apache OFBiz Forced Browsing Vulnerability,Forced Browsing,02 04 2025,02 25 2025,21,No
+Apple,Multiple Products,Apple Multiple Products Use-After-Free Vulnerability,Use-After-Free,01 29 2025,02 19 2025,21,Yes
+SonicWall,SMA1000 Appliances,SonicWall SMA1000 Appliances Deserialization Vulnerability,Deserialization,01 24 2025,02 14 2025,21,Yes
+JQuery,JQuery,JQuery Cross-Site Scripting (XSS) Vulnerability,Cross-Site Scripting (XSS),01 23 2025,02 13 2025,21,No
+Aviatrix,Controllers,Aviatrix Controllers OS Command Injection Vulnerability,OS Command Injection,01 16 2025,02 06 2025,21,No
+Microsoft,Windows,Microsoft Windows Hyper-V NT Kernel Integration VSP Use-After-Free Vulnerability,Use-After-Free,01 14 2025,02 04 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Hyper-V NT Kernel Integration VSP Use-After-Free Vulnerability,Use-After-Free,01 14 2025,02 04 2025,21,Yes
+Microsoft,Windows,Microsoft Windows Hyper-V NT Kernel Integration VSP Heap-based Buffer Overflow Vulnerability,Heap-Based Buffer Overflow,01 14 2025,02 04 2025,21,Yes
+Fortinet,FortiOS and FortiProxy,Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability,Authentication Bypass,01 14 2025,01 21 2025,7,No
+Qlik,Sense,Qlik Sense HTTP Tunneling Vulnerability,Privilege Escalation,01 13 2025,02 03 2025,21,No
+BeyondTrust,Privileged Remote Access (PRA) and Remote Support (RS),BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) OS Command Injection Vulnerability,OS Command Injection,01 13 2025,02 03 2025,21,No
+Ivanti,"Connect Secure, Policy Secure, and ZTA Gateways","Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability",Stack-Based Buffer Overflow,01 08 2025,01 15 2025,7,Yes
+Oracle,WebLogic Server,Oracle WebLogic Server Unspecified Vulnerability,Unspecified,01 07 2025,01 28 2025,21,No
+Mitel,MiCollab,Mitel MiCollab Path Traversal Vulnerability,Path Traversal / File Inclusion,01 07 2025,01 28 2025,21,No
+Mitel,MiCollab,Mitel MiCollab Path Traversal Vulnerability,Path Traversal / File Inclusion,01 07 2025,01 28 2025,21,No

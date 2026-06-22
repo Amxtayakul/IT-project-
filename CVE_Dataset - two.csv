@@ -1,0 +1,244 @@
+vendorProject,vulnerabilityType,incubationPeriod
+WatchGuard,Out-of-Bounds Write,7
+ASUS,Embedded Malicious Code (Supply Chain),21
+SonicWall,Privilege Escalation,7
+Cisco,Improper Input Validation,7
+Fortinet,Improper Verification of Cryptographic Signature,7
+Gladinet,Path Traversal / File Inclusion,21
+Apple,Use-After-Free,21
+Sierra Wireless,Unrestricted File Upload,21
+Google,Out-of-Bounds Memory Access,21
+OSGeo,XXE (XML External Entity),21
+RARLAB,Path Traversal / File Inclusion,21
+Microsoft,Use-After-Free,21
+D-Link,Buffer Overflow,21
+Array Networks,OS Command Injection,21
+Meta,Remote Code Execution (RCE),7
+OpenPLC,File Upload Abuse,21
+Android,Information Disclosure,21
+Android,Privilege Escalation,21
+OpenPLC,Cross-Site Scripting (XSS),21
+Oracle,Authentication Bypass,21
+Google,Type Confusion,21
+Fortinet,OS Command Injection,7
+Fortinet,Path Traversal / File Inclusion,7
+Gladinet,Privilege Escalation,21
+Microsoft,Race Condition,21
+WatchGuard,Out-of-Bounds Write,21
+Samsung,Out-of-Bounds Write,21
+CWP,OS Command Injection,21
+Gladinet,Information Disclosure,21
+Broadcom,Privilege Escalation,21
+XWiki,Code Injection,21
+Dassault SystÃ¨mes,Code Injection,21
+Dassault SystÃ¨mes,Privilege Escalation,21
+Adobe,Improper Input Validation,21
+Microsoft,Deserialization,21
+Motex,Authentication Bypass,21
+Apple,Unspecified,21
+Kentico,Authentication Bypass,21
+Kentico,Authentication Bypass,21
+Microsoft,Privilege Escalation,21
+Oracle,Server-Side Request Forgery (SSRF),21
+Adobe,Unspecified,21
+IGEL,Expired Cryptographic Key,21
+Microsoft,Untrusted Pointer Dereference,21
+Microsoft,Improper Access Control,21
+SKYSEA,Authentication Bypass,21
+Grafana Labs,Path Traversal / File Inclusion,21
+Synacor,Cross-Site Scripting (XSS),21
+Linux,Out-of-Bounds Write,21
+Microsoft,Memory Corruption,21
+Microsoft,Privilege Escalation,21
+Microsoft,Out-of-Bounds Write,21
+Microsoft,Remote Code Execution,21
+Mozilla,Memory Corruption,21
+Oracle,Unspecified,21
+GNU,OS Command Injection,21
+Jenkins,Remote Code Execution,21
+Juniper,Authentication Bypass,21
+Samsung,Out-of-Bounds Write,21
+Smartbedded,OS Command Injection,21
+Sudo,Privilege Escalation,21
+Libraesva,OS Command Injection,21
+Fortra,Deserialization,21
+Cisco,Stack-Based Buffer Overflow,21
+Adminer,Server-Side Request Forgery (SSRF),21
+Cisco,Missing Authorization,1
+Cisco,Buffer Overflow,1
+Google,Type Confusion,21
+Dassault SystÃ¨mes,Deserialization,21
+Linux,Race Condition,21
+Android,Use-After-Free,21
+Sitecore,Deserialization,21
+TP-Link,Authentication Bypass,21
+TP-Link,OS Command Injection,21
+TP-Link,Authentication Bypass,21
+Meta Platforms,Privilege Escalation,21
+Sangoma,Authentication Bypass,21
+Citrix,Memory Overflow,2
+Git,Link Following,21
+Citrix,Privilege Escalation,21
+Citrix,Deserialization,21
+Apple,Out-of-Bounds Write,21
+Trend Micro,OS Command Injection,21
+N-able,OS Command Injection,7
+N-able,Deserialization,7
+RARLAB,Path Traversal,21
+Microsoft,Remote Code Execution,21
+Microsoft,Memory Corruption,21
+D-Link,Information Disclosure,21
+D-Link,OS Command Injection,21
+D-Link,Download Without Integrity Check,21
+PaperCut,Cross-Site Request Forgery (CSRF),21
+Cisco,Code Injection,21
+Cisco,Code Injection,21
+SysAid,XXE (XML External Entity),21
+SysAid,XXE (XML External Entity),21
+Google,Privilege Escalation,21
+CrushFTP,Authentication Bypass,21
+Microsoft,Code Injection,1
+Microsoft,Improper Authentication,1
+Microsoft,Deserialization,1
+Fortinet,SQL Injection,21
+Wing FTP Server,Null Byte Injection,21
+Citrix,Out-of-Bounds Read,1
+Synacor,Server-Side Request Forgery (SSRF),21
+Rails,Path Traversal / File Inclusion,21
+PHP,OS Command Injection,21
+Looking Glass,Buffer Overflow,21
+Google,Type Confusion,21
+TeleMessage,Information Disclosure,21
+TeleMessage,Insecure Default Configuration,21
+Citrix,Buffer Overflow,21
+Fortinet,Hard-Coded Credential/Key,21
+D-Link,Path Traversal / File Inclusion,21
+AMI,Authentication Bypass,21
+Linux,Improper Ownership Management,21
+TP-Link,OS Command Injection,21
+Apple,Unspecified,21
+Microsoft,Path Traversal / File Inclusion,21
+Wazuh,Deserialization,21
+Roundcube,Cross-Site Scripting (XSS),21
+Erlang,Authentication Bypass,21
+Google,Out-of-Bounds Read/Write,21
+Qualcomm,Privilege Escalation,21
+Qualcomm,Privilege Escalation,21
+Qualcomm,Use-After-Free,21
+ASUS,Authentication Bypass,21
+ConnectWise,Code Injection,21
+Craft CMS,Code Injection,21
+Craft CMS,Code Injection,21
+ASUS,OS Command Injection,21
+Samsung,Path Traversal / File Inclusion,21
+ZKTeco,Path Traversal / File Inclusion,21
+Synacor,Cross-Site Scripting (XSS),21
+Srimax,Path Traversal / File Inclusion,21
+MDaemon,Cross-Site Scripting (XSS),21
+Ivanti,Code Injection,21
+Ivanti,Authentication Bypass,21
+SAP,Deserialization,21
+DrayTek,OS Command Injection,21
+Fortinet,Stack-Based Buffer Overflow,21
+Microsoft,Use-After-Free,21
+Microsoft,Type Confusion,21
+Microsoft,Heap-Based Buffer Overflow,21
+Microsoft,Use-After-Free,21
+Microsoft,Use-After-Free,21
+TeleMessage,Hidden Functionality / Cleartext Storage,21
+GeoVision,OS Command Injection,21
+GeoVision,OS Command Injection,21
+FreeType,Out-of-Bounds Write,21
+Langflow,Authentication Bypass,21
+Commvault,Path Traversal / File Inclusion,21
+Yiiframework,Path Traversal / File Inclusion,21
+Apache,Security Feature Bypass,21
+SonicWall,OS Command Injection,21
+SAP,File Upload Abuse,21
+Broadcom,Code Injection,21
+Qualitia,Stack-Based Buffer Overflow,21
+Commvault,Unspecified,21
+Microsoft,Path Traversal / File Inclusion,21
+Apple,Arbitrary Read/Write,21
+Apple,Memory Corruption,21
+SonicWall,OS Command Injection,21
+Linux,Out-of-Bounds Read,21
+Linux,Out-of-Bounds Access,21
+Microsoft,Use-After-Free,21
+Gladinet,Deserialization,21
+CrushFTP,Authentication Bypass,21
+Ivanti,Stack-Based Buffer Overflow,7
+Apache,Path Traversal / File Inclusion,21
+Cisco,Hard-Coded Credential/Key,21
+Google,Privilege Escalation,21
+Sitecore,Deserialization,21
+Sitecore,Deserialization,21
+reviewdog,Embedded Malicious Code,21
+SAP,Path Traversal / File Inclusion,21
+NAKIVO,Path Traversal / File Inclusion,21
+Edimax,OS Command Injection,21
+tj-actions,Embedded Malicious Code,21
+Fortinet,Authentication Bypass,21
+Juniper,Code Injection,21
+Apple,Out-of-Bounds Write,21
+Microsoft,Heap-Based Buffer Overflow,21
+Microsoft,Out-of-Bounds Read,21
+Microsoft,Integer Overflow,21
+Microsoft,Information Disclosure,21
+Microsoft,Use-After-Free,21
+Microsoft,Security Feature Bypass,21
+Ivanti,Path Traversal / File Inclusion,21
+Ivanti,Path Traversal / File Inclusion,21
+Ivanti,Path Traversal / File Inclusion,21
+Advantive,File Upload Abuse,21
+Advantive,SQL Injection,21
+VMware,Out-of-Bounds Read,21
+VMware,Arbitrary Write,21
+VMware,Out-of-Bounds Write,21
+Linux,Uninitialized Resource Use,21
+Progress,Path Traversal / File Inclusion,21
+Microsoft,Privilege Escalation,21
+Hitachi Vantara,Code Injection,21
+Hitachi Vantara,Privilege Escalation,21
+Cisco,OS Command Injection,21
+Synacor,Cross-Site Scripting (XSS),21
+Microsoft,Privilege Escalation,21
+Oracle,Deserialization,21
+Adobe,Deserialization,21
+Microsoft,Privilege Escalation,21
+Palo Alto Networks,Path Traversal / File Inclusion,21
+Craft CMS,Code Injection,21
+Palo Alto Networks,Authentication Bypass,21
+SonicWall,Authentication Bypass,21
+SimpleHelp,Path Traversal / File Inclusion,21
+Apple,Privilege Escalation,21
+Mitel,Argument Injection,21
+Zyxel,OS Command Injection,21
+Zyxel,OS Command Injection,21
+Microsoft,Heap-Based Buffer Overflow,21
+Microsoft,Link Following,21
+Trimble,Deserialization,21
+Sophos,Buffer Overflow,21
+Sophos,SQL Injection,21
+Microsoft,Improper Input Validation,21
+Audinate,DLL Sideloading,21
+7-Zip,Security Feature Bypass,21
+Linux,Out-of-Bounds Write,21
+Paessler,Path Traversal / File Inclusion,21
+Paessler,OS Command Injection,21
+Microsoft,Information Disclosure,21
+Apache,Forced Browsing,21
+Apple,Use-After-Free,21
+SonicWall,Deserialization,21
+JQuery,Cross-Site Scripting (XSS),21
+Aviatrix,OS Command Injection,21
+Microsoft,Use-After-Free,21
+Microsoft,Use-After-Free,21
+Microsoft,Heap-Based Buffer Overflow,21
+Fortinet,Authentication Bypass,7
+Qlik,Privilege Escalation,21
+BeyondTrust,OS Command Injection,21
+Ivanti,Stack-Based Buffer Overflow,7
+Oracle,Unspecified,21
+Mitel,Path Traversal / File Inclusion,21
+Mitel,Path Traversal / File Inclusion,21
